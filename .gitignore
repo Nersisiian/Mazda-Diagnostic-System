@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs / runtime artifacts
+*.log
+mazda_dtc_log.txt
+
+# OS
+Thumbs.db
+Desktop.ini
